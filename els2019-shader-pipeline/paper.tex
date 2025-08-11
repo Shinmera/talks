@@ -34,7 +34,7 @@
 
 \title{Shader Pipeline and Effect Encapsulation using CLOS}
 
-\author{Nicolas Hafner}
+\author{Yukari Hafner}
 \affiliation{%
   \institution{Shirakumo.org}
   \city{Zürich}
@@ -420,10 +420,10 @@ With this algorithm we reduce the number of necessary textures to allocate down 
 As a proof of concept we have implemented these protocols and mechanisms, as well as the passes shown in \autoref{fig:render-pipeline}. As the code required to do so is quite lengthy and involved, and the graphics techniques used are beyond the scope of this paper, we will omit the code. The relevant outline of the passes and the pipeline involved has already been shown in \hyperref[pipelines]{section 5}. \\
 
 Nevertheless, you can find the complete code online at the following pages: \\
-\url{https://github.com/Shirakumo/trial/blob/b889d50/deferred.lisp} \\
-\url{https://github.com/Shirakumo/trial/blob/b889d50/hdr.lisp} \\
-\url{https://github.com/Shirakumo/trial/blob/b889d50/shadow-map.lisp} \\
-\url{https://github.com/Shirakumo/trial/blob/b889d50/workbench.lisp} \\
+\url{https://shirakumo.org/project/trial/blob/b889d50/deferred.lisp} \\
+\url{https://shirakumo.org/project/trial/blob/b889d50/hdr.lisp} \\
+\url{https://shirakumo.org/project/trial/blob/b889d50/shadow-map.lisp} \\
+\url{https://shirakumo.org/project/trial/blob/b889d50/workbench.lisp} \\
 
 \autoref{fig:pipeline-gbuffer}, \autoref{fig:pipeline-shadow}, \autoref{fig:pipeline-lighting}, \autoref{fig:pipeline-blur}, and \autoref{fig:pipeline-frame} show the output textures produced by the various stages for a simple scene.
 
@@ -509,9 +509,9 @@ I would like to thank Michal ``phoe'' Herda, Robert Strandh, Michael Reis, and a
 
 \section{Implementation}\label{implementation}
 An implementation of the proposed system can be found at \\
-\url{https://github.com/Shirakumo/trial/blob/b889d50/shader-pass.lisp} \\
-\url{https://github.com/Shirakumo/trial/blob/b889d50/pipeline.lisp} \\
-\url{https://github.com/Shinmera/flow} \\
+\url{https://shirakumo.org/project/trial/blob/b889d50/shader-pass.lisp} \\
+\url{https://shirakumo.org/project/trial/blob/b889d50/pipeline.lisp} \\
+\url{https://shinmera.com/project/flow} \\
 
 \bibliography{paper}
 \end{document}

@@ -48,7 +48,7 @@
 \numberofauthors{1}
 \author{
 \alignauthor
-Nicolas Hafner\\
+Yukari Hafner\\
        \affaddr{Shirakumo.org}\\
        \affaddr{Zürich, Switzerland}\\
        \email{shinmera@tymoon.eu}
@@ -144,7 +144,7 @@ This implementation is a particularly primitive and straight-forward one, in ord
 
 Using direct overwriting of definitions means that all applications must use the same implementation. However, usually this effect is intended, as we want to maximise the sharing between them. If an implementation should have special needs, it can always bypass the interfaces and make direct use of whatever it might depend on. This approach with interfaces does bring some benefits, however. For one, it allows the implementations to be as efficient as possible, as there is no intermediate layer of redirection. \\
 
-Radiance provides standard interface definitions for all of the components we require for the blog application, and more. A full list of the interfaces and their descriptions is available in the Radiance documentation\footnote{\url{https://github.com/Shirakumo/radiance/\#interface}}. Thus, Radiance can be used like a macro-framework, but does not load any features unless specifically required. Additionally, any of the implementations can be exchanged by a system administrator for ones that more closely match their requirements, without having to change anything about the application code.\\
+Radiance provides standard interface definitions for all of the components we require for the blog application, and more. A full list of the interfaces and their descriptions is available in the Radiance documentation\footnote{\url{https://shirakumo.org/project/radiance/\#interface}}. Thus, Radiance can be used like a macro-framework, but does not load any features unless specifically required. Additionally, any of the implementations can be exchanged by a system administrator for ones that more closely match their requirements, without having to change anything about the application code.\\
 
 Finally, Radiance provides a system that allows the programmer to optionally depend on an interface. This mechanism is useful to model something like the user preferences mentioned in our example application. An administrator might not always want to provide an administration or settings panel. To make this dependency optional, we can defer the compilation and evaluation of our relevant logic to a later point, after an implementation has been loaded. For an imaginary \code{user-settings} interface, an example might look like the following:
 
